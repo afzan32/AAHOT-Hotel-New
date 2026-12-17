@@ -1,0 +1,6 @@
+{
+  "name": "AAHOT — Burgers, Kottu & Fast Food in Colombo",
+  "description": "AAHOT is a hamburger and fast-food restaurant in Colombo, Sri Lanka serving juicy burgers, chicken fried rice, kottu, BBQ chicken with chapati, and shawarma for dine-in and takeaway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
